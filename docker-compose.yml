@@ -1,0 +1,8 @@
+services:
+  mockups:
+    build: .
+    image: straits-door-mockups:latest
+    container_name: straits-door-mockups
+    restart: unless-stopped
+    ports:
+      - "8080:80"
